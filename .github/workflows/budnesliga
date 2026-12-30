@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UEFA Portal | Bundesliga</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo-link">
+      <span class="logo-badge">UEFA</span>
+      <span>UEFA Portal</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Početna</a></li>
+      <li class="nav-item"><a href="o-uefi.html" class="nav-link">O UEFA-i</a></li>
+      <li class="nav-item has-dropdown">
+        <a href="takmicenja.html" class="nav-link">Glavna takmičenja ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="premier-league.html">Premier League</a></li>
+          <li><a href="la-liga.html">La Liga</a></li>
+          <li><a href="serie-a.html">Serie A</a></li>
+          <li><a href="bundesliga.html">Bundesliga</a></li>
+          <li><a href="super-liga.html">Super liga</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="world-cup-turnir.html" class="nav-link">World Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="world-cup-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="world-cup-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="euro-turnir.html" class="nav-link">Euro Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="euro-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="euro-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="womens.html" class="nav-link">Women's</a></li>
+      <li class="nav-item"><a href="galerija.html" class="nav-link">Galerija</a></li>
+      <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li class="nav-item"><a href="registracija.html" class="nav-link">Registracija</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button type="button" id="themeToggle" class="theme-btn">Tamna</button>
+      <button type="button" id="hamburgerBtn" class="hamburger" aria-label="Meni">☰</button>
+    </div>
+  </nav>
+  <main class="page-wrapper">
+    <div class="content-grid">
+      <div>
+        <h1>Bundesliga</h1>
+        <p><strong>Bundesliga</strong> je profesionalna fudbalska liga Nemačke osnovana 1963. godine. Poznata je po najvećoj prosečnoj posećenosti stadiona u Evropi, pristupačnim cenama ulaznica i čuvenom pravilu vlasništva <strong>50+1</strong>, koje garantuje da navijači i članovi kluba zadržavaju većinsko pravo glasa u većini nemačkih klubova.</p>
+        <p><strong>Kako funkcioniše:</strong> Za razliku od Engleske, Španije i Italije, Bundesliga ima <strong>18 klubova</strong> i igra se ukupno 34 kola, uz tradicionalnu zimsku pauzu. Prve četiri ekipe idu u Ligu šampiona. Kada je reč o opstanku, poslednja dva tima (17. i 18.) direktno ispadaju u 2. Bundesligu, dok 16. tim igra dvomeč baraža (<em>Relegation</em>) protiv trećeplasirane ekipe iz druge lige.</p>
+        <p>Taktički, Bundesliga je sinonim za brz, direktan, napadački fudbal sa mnogo golova i sjajnim sistemom razvoja mladih igrača.</p>
+
+        <h2>Najpoznatiji timovi u ligi</h2>
+        <div class="club-grid">
+          <div class="club-chip">FC Bayern München</div>
+          <div class="club-chip">Borussia Dortmund</div>
+          <div class="club-chip">Bayer 04 Leverkusen</div>
+          <div class="club-chip">RB Leipzig</div>
+          <div class="club-chip">Eintracht Frankfurt</div>
+          <div class="club-chip">VfB Stuttgart</div>
+          <div class="club-chip">Borussia Mönchengladbach</div>
+          <div class="club-chip">VfL Wolfsburg</div>
+        </div>
+      </div>
+      <aside class="sticky-note">
+        <h3>Bundesliga ukratko</h3>
+        <ul class="info-list">
+          <li><strong>Država:</strong> Nemačka</li>
+          <li><strong>Osnovano:</strong> 1963.</li>
+          <li><strong>Broj klubova:</strong> 18 (34 kola)</li>
+          <li><strong>Specifičnost:</strong> Pravilo vlasništva 50+1</li>
+          <li><strong>Baraž:</strong> 16. tim vs 3. iz 2. lige</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 UEFA Portal — Edukativni web projekat</p>
+    <p>Sva prava zadržana.</p>
+  </footer>
+  <button type="button" id="backToTop" aria-label="Nazad na vrh">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
