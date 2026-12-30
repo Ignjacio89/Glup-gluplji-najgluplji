@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UEFA Portal | UEFA Women's</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo-link">
+      <span class="logo-badge">UEFA</span>
+      <span>UEFA Portal</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Početna</a></li>
+      <li class="nav-item"><a href="o-uefi.html" class="nav-link">O UEFA-i</a></li>
+      <li class="nav-item has-dropdown">
+        <a href="liga-sampiona.html" class="nav-link">Lige ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="liga-sampiona.html">Liga šampiona</a></li>
+          <li><a href="liga-evrope.html">Liga Evrope</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="takmicenja.html" class="nav-link">Glavna takmičenja ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="premier-league.html">Premier League</a></li>
+          <li><a href="la-liga.html">La Liga</a></li>
+          <li><a href="serie-a.html">Serie A</a></li>
+          <li><a href="bundesliga.html">Bundesliga</a></li>
+          <li><a href="super-liga.html">Super liga</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="world-cup-turnir.html" class="nav-link">World Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="world-cup-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="world-cup-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="euro-turnir.html" class="nav-link">Euro Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="euro-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="euro-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="womens.html" class="nav-link">Women's</a></li>
+      <li class="nav-item"><a href="galerija.html" class="nav-link">Galerija</a></li>
+      <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li class="nav-item"><a href="registracija.html" class="nav-link">Registracija</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button type="button" id="themeToggle" class="theme-btn">Tamna</button>
+      <button type="button" id="hamburgerBtn" class="hamburger" aria-label="Meni">☰</button>
+    </div>
+  </nav>
+  <main class="page-wrapper">
+    <div class="content-grid">
+      <div>
+        <h1>UEFA Women's Football</h1>
+        <p><strong>Ženski fudbal</strong> pod okriljem UEFA-e poslednjih godina beleži najbrži rast gledanosti, sponzorstava i posećenosti stadiona u čitavoj istoriji sporta. Kroz strategiju <em>Time for Action / Unstoppable</em>, UEFA je uložila značajna sredstva u profesionalizaciju ženskih liga, uslove treninga i ravnopravniji tretman igračica.</p>
+        <p><strong>Glavna takmičenja i kako funkcionišu:</strong></p>
+        <ul class="info-list">
+          <li><strong>UEFA Women's Champions League (UWCL):</strong> Najjače klupsko takmičenje za žene u Evropi. Ekipe prolaze kroz kvalifikacione runde do grupne faze i nokaut turnira do velikog finala. Dominiraju klubovi poput Barselone, Liona, Čelsija, Arsenala i Volfsburga.</li>
+          <li><strong>UEFA Women's Euro:</strong> Evropsko prvenstvo za ženske reprezentacije koje se održava svake četiri godine. Okuplja 16 selekcija podeljenih u 4 grupe, a po dve najbolje idu u četvrtfinale.</li>
+          <li><strong>UEFA Women's Nations League:</strong> Novo reprezentativno takmičenje podeljeno u lige A, B i C koje je direktno povezano sa kvalifikacijama za Women's Euro i Svetsko prvenstvo.</li>
+          <li><strong>Omladinske ženske selekcije:</strong> UEFA organizuje i prvenstva za WU-19 i WU-17 kategorije.</li>
+        </ul>
+
+        <h2>Vodeći ženski klubovi u Evropi</h2>
+        <div class="club-grid">
+          <div class="club-chip">FC Barcelona Femení</div>
+          <div class="club-chip">Olympique Lyonnais (Lion)</div>
+          <div class="club-chip">Chelsea FC Women</div>
+          <div class="club-chip">Arsenal Women</div>
+          <div class="club-chip">VfL Wolfsburg Frauen</div>
+          <div class="club-chip">FC Bayern München Frauen</div>
+        </div>
+      </div>
+      <aside class="sticky-note">
+        <h3>Women's ukratko</h3>
+        <ul class="info-list">
+          <li><strong>Klupski vrh:</strong> Women's Champions League</li>
+          <li><strong>Reprezentativni vrh:</strong> Women's Euro (16 timova)</li>
+          <li><strong>Novitet:</strong> Women's Nations League</li>
+          <li><strong>Omladinci:</strong> WU-19 i WU-17</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 UEFA Portal — Edukativni web projekat</p>
+    <p>Sva prava zadržana.</p>
+  </footer>
+  <button type="button" id="backToTop" aria-label="Nazad na vrh">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
