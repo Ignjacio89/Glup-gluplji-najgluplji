@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UEFA Portal | Super liga Srbije</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo-link">
+      <span class="logo-badge">UEFA</span>
+      <span>UEFA Portal</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Početna</a></li>
+      <li class="nav-item"><a href="o-uefi.html" class="nav-link">O UEFA-i</a></li>
+      <li class="nav-item has-dropdown">
+        <a href="takmicenja.html" class="nav-link">Glavna takmičenja ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="premier-league.html">Premier League</a></li>
+          <li><a href="la-liga.html">La Liga</a></li>
+          <li><a href="serie-a.html">Serie A</a></li>
+          <li><a href="bundesliga.html">Bundesliga</a></li>
+          <li><a href="super-liga.html">Super liga</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="world-cup-turnir.html" class="nav-link">World Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="world-cup-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="world-cup-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="euro-turnir.html" class="nav-link">Euro Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="euro-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="euro-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="womens.html" class="nav-link">Women's</a></li>
+      <li class="nav-item"><a href="galerija.html" class="nav-link">Galerija</a></li>
+      <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li class="nav-item"><a href="registracija.html" class="nav-link">Registracija</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button type="button" id="themeToggle" class="theme-btn">Tamna</button>
+      <button type="button" id="hamburgerBtn" class="hamburger" aria-label="Meni">☰</button>
+    </div>
+  </nav>
+  <main class="page-wrapper">
+    <div class="content-grid">
+      <div>
+        <h1>Super liga Srbije</h1>
+        <p><strong>Super liga Srbije</strong> je najviši rang domaćeg klupskog fudbala, osnovana u ovom obliku 2006. godine. Predstavlja centralno nacionalno takmičenje iz kojeg klubovi ostvaruju plasman u kvalifikacije za UEFA Ligu šampiona, Ligu Evrope i Ligu konferencija.</p>
+        <p><strong>Kako funkcioniše:</strong> Liga broji 16 klubova i podeljena je na dve faze. U prvoj (preliminarnoj) fazi igra se dvokružno 30 kola. Nakon toga tabela se deli na gornju polovinu (<strong>plej-of</strong>, prvih 8 ekipa koje se bore za titulu i Evropu) i donju polovinu (<strong>plej-aut</strong>, preostalih 8 ekipa koje se bore za opstanak), pri čemu se igra još 7 kola jednokružno. Ukupno se odigra 37 kola. Poslednja dva tima direktno ispadaju u Prvu ligu Srbije, dok 13. i 14. igraju baraž za opstanak.</p>
+        <p>Najveću pažnju javnosti privlači <em>Večiti derbi</em> između Crvene zvezde i Partizana, dok liga poslednjih godina sve više služi i kao odskočna daska za mlade talente ka najjačim evropskim ligama.</p>
+
+        <h2>Poznati timovi u ligi</h2>
+        <div class="club-grid">
+          <div class="club-chip">FK Crvena zvezda (Beograd)</div>
+          <div class="club-chip">FK Partizan (Beograd)</div>
+          <div class="club-chip">FK Vojvodina (Novi Sad)</div>
+          <div class="club-chip">FK Čukarički (Beograd)</div>
+          <div class="club-chip">FK TSC (Bačka Topola)</div>
+          <div class="club-chip">FK Radnički (Niš)</div>
+          <div class="club-chip">FK Spartak (Subotica)</div>
+          <div class="club-chip">FK Napredak (Kruševac)</div>
+        </div>
+      </div>
+      <aside class="sticky-note">
+        <h3>Super liga ukratko</h3>
+        <ul class="info-list">
+          <li><strong>Država:</strong> Srbija</li>
+          <li><strong>Broj klubova:</strong> 16</li>
+          <li><strong>Format:</strong> 30 kola + 7 (plej-of / plej-aut)</li>
+          <li><strong>UEFA put:</strong> Kvalifikacije za LŠ, LE i LK</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 UEFA Portal — Edukativni web projekat</p>
+    <p>Sva prava zadržana.</p>
+  </footer>
+  <button type="button" id="backToTop" aria-label="Nazad na vrh">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
