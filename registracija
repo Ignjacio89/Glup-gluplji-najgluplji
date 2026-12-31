@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UEFA Portal | Registracija</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo-link">
+      <span class="logo-badge">UEFA</span>
+      <span>UEFA Portal</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Početna</a></li>
+      <li class="nav-item"><a href="o-uefi.html" class="nav-link">O UEFA-i</a></li>
+      <li class="nav-item has-dropdown">
+        <a href="liga-sampiona.html" class="nav-link">Lige ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="liga-sampiona.html">Liga šampiona</a></li>
+          <li><a href="liga-evrope.html">Liga Evrope</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="takmicenja.html" class="nav-link">Glavna takmičenja ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="premier-league.html">Premier League</a></li>
+          <li><a href="la-liga.html">La Liga</a></li>
+          <li><a href="serie-a.html">Serie A</a></li>
+          <li><a href="bundesliga.html">Bundesliga</a></li>
+          <li><a href="super-liga.html">Super liga</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="world-cup-turnir.html" class="nav-link">World Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="world-cup-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="world-cup-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="euro-turnir.html" class="nav-link">Euro Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="euro-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="euro-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="womens.html" class="nav-link">Women's</a></li>
+      <li class="nav-item"><a href="galerija.html" class="nav-link">Galerija</a></li>
+      <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li class="nav-item"><a href="registracija.html" class="nav-link">Registracija</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button type="button" id="themeToggle" class="theme-btn">Tamna</button>
+      <button type="button" id="hamburgerBtn" class="hamburger" aria-label="Meni">☰</button>
+    </div>
+  </nav>
+  <main class="page-wrapper">
+    <h1>Registracija i kontakt</h1>
+    <p>Budi u toku sa evropskim fudbalom — prijavi se na naš bilten kako bi dobijao pregled kola najjačih liga, termine kvalifikacija za Euro i World Cup, kao i najzanimljivije vesti iz ženskog fudbala.</p>
+    <form id="registrationForm">
+      <div class="form-grid">
+        <div class="form-group"><label for="ime">Ime i prezime *</label><input type="text" id="ime" required placeholder="Unesite ime i prezime"></div>
+        <div class="form-group"><label for="email">Email adresa *</label><input type="email" id="email" required placeholder="ime@primer.com"></div>
+        <div class="form-group"><label for="lozinka">Lozinka</label><input type="password" id="lozinka" placeholder="Unesite lozinku"></div>
+        <div class="form-group"><label for="datum">Datum rođenja</label><input type="date" id="datum"></div>
+        <div class="form-group">
+          <label for="liga">Omiljena liga</label>
+          <select id="liga">
+            <option value="premier">Premier League</option>
+            <option value="laliga">La Liga</option>
+            <option value="seriea">Serie A</option>
+            <option value="bundesliga">Bundesliga</option>
+            <option value="superliga">Super liga</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Obaveštenja</label>
+            <div class="checkbox-inline">
+              <input type="checkbox" id="vesti" checked>
+              <label for="vesti">Primaj najnovije vesti</label>
+            </div>
+        </div>
+        <div class="form-group full"><label for="poruka">Poruka / komentar</label><textarea id="poruka" rows="4" placeholder="Napišite vašu poruku..."></textarea></div>
+      </div>
+      <button type="submit" class="btn-primary">Pošalji prijavu</button>
+      <p id="formMessage" class="form-msg"></p>
+    </form>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 UEFA Portal — Edukativni web projekat</p>
+    <p>Sva prava zadržana.</p>
+  </footer>
+  <button type="button" id="backToTop" aria-label="Nazad na vrh">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
