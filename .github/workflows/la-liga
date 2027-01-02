@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UEFA Portal | La Liga</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo-link">
+      <span class="logo-badge">UEFA</span>
+      <span>UEFA Portal</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Početna</a></li>
+      <li class="nav-item"><a href="o-uefi.html" class="nav-link">O UEFA-i</a></li>
+      <li class="nav-item has-dropdown">
+        <a href="takmicenja.html" class="nav-link">Glavna takmičenja ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="premier-league.html">Premier League</a></li>
+          <li><a href="la-liga.html">La Liga</a></li>
+          <li><a href="serie-a.html">Serie A</a></li>
+          <li><a href="bundesliga.html">Bundesliga</a></li>
+          <li><a href="super-liga.html">Super liga</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="world-cup-turnir.html" class="nav-link">World Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="world-cup-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="world-cup-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="euro-turnir.html" class="nav-link">Euro Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="euro-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="euro-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="womens.html" class="nav-link">Women's</a></li>
+      <li class="nav-item"><a href="galerija.html" class="nav-link">Galerija</a></li>
+      <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li class="nav-item"><a href="registracija.html" class="nav-link">Registracija</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button type="button" id="themeToggle" class="theme-btn">Tamna</button>
+      <button type="button" id="hamburgerBtn" class="hamburger" aria-label="Meni">☰</button>
+    </div>
+  </nav>
+  <main class="page-wrapper">
+    <div class="content-grid">
+      <div>
+        <h1>La Liga (Primera División)</h1>
+        <p><strong>La Liga</strong> je elitno špansko fudbalsko takmičenje pokrenuto 1929. godine. Kroz istoriju je izgradila reputaciju lige sa najvišim tehničkim kvalitetom, taktičkom disciplinom i najvećim brojem osvojenih evropskih trofeja (kako u Ligi šampiona, tako i u Ligi Evrope).</p>
+        <p><strong>Kako funkcioniše:</strong> U ligi nastupa 20 klubova po standardnom dvokružnom sistemu od 38 kola. Zanimljivo pravilo La Lige je da u slučaju istog broja bodova na kraju sezone, prvo odlučuje <em>međusobni skor</em> između izjednačenih ekipa, a tek potom ukupna gol-razlika. Četiri najbolja tima idu u Ligu šampiona, peti i šesti u Ligu Evrope/Konferencija, dok poslednja tri ispadaju u Segundu (La Liga 2).</p>
+        <p>Posebnu težinu ligi daje jedno od najvećih sportskih rivalstava na svetu — <em>El Clásico</em> između Real Madrida i Barselone, koje prate stotine miliona gledalaca širom planete.</p>
+
+        <h2>Najpoznatiji timovi u ligi</h2>
+        <div class="club-grid">
+          <div class="club-chip">Real Madrid</div>
+          <div class="club-chip">FC Barcelona</div>
+          <div class="club-chip">Atlético Madrid</div>
+          <div class="club-chip">Sevilla FC</div>
+          <div class="club-chip">Athletic Club (Bilbao)</div>
+          <div class="club-chip">Real Sociedad</div>
+          <div class="club-chip">Real Betis</div>
+          <div class="club-chip">Valencia CF</div>
+        </div>
+      </div>
+      <aside class="sticky-note">
+        <h3>La Liga ukratko</h3>
+        <ul class="info-list">
+          <li><strong>Država:</strong> Španija</li>
+          <li><strong>Osnovano:</strong> 1929.</li>
+          <li><strong>Broj klubova:</strong> 20 (38 kola)</li>
+          <li><strong>Kriterijum kod remija:</strong> Međusobni skor</li>
+          <li><strong>Ispadanje:</strong> Poslednja 3 idu u La Liga 2</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 UEFA Portal — Edukativni web projekat</p>
+    <p>Sva prava zadržana.</p>
+  </footer>
+  <button type="button" id="backToTop" aria-label="Nazad na vrh">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
