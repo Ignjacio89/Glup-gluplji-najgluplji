@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UEFA Portal | Liga šampiona</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo-link">
+      <span class="logo-badge">UEFA</span>
+      <span>UEFA Portal</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Početna</a></li>
+      <li class="nav-item"><a href="o-uefi.html" class="nav-link">O UEFA-i</a></li>
+      <li class="nav-item has-dropdown">
+        <a href="liga-sampiona.html" class="nav-link active">Lige ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="liga-sampiona.html" class="active">Liga šampiona</a></li>
+          <li><a href="liga-evrope.html">Liga Evrope</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="takmicenja.html" class="nav-link">Glavna takmičenja ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="premier-league.html">Premier League</a></li>
+          <li><a href="la-liga.html">La Liga</a></li>
+          <li><a href="serie-a.html">Serie A</a></li>
+          <li><a href="bundesliga.html">Bundesliga</a></li>
+          <li><a href="super-liga.html">Super liga</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="world-cup-turnir.html" class="nav-link">World Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="world-cup-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="world-cup-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="euro-turnir.html" class="nav-link">Euro Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="euro-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="euro-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="womens.html" class="nav-link">Women's</a></li>
+      <li class="nav-item"><a href="galerija.html" class="nav-link">Galerija</a></li>
+      <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li class="nav-item"><a href="registracija.html" class="nav-link">Registracija</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button type="button" id="themeToggle" class="theme-btn">Tamna</button>
+      <button type="button" id="hamburgerBtn" class="hamburger" aria-label="Meni">☰</button>
+    </div>
+  </nav>
+
+  <main class="page-wrapper">
+    <h1>Liga šampiona</h1>
+    <p>Liga šampiona predstavlja apsolutni vrh evropskog klupskog fudbala i jedno od najpraćenijih sportskih takmičenja na planeti. Osnovana 1955. godine kao Kup evropskih šampiona, evoluirala je u moderan brend koji svake sezone spaja istoriju, taktičku inovaciju, finansijsku snagu i nezaboravne nokaut večeri.</p>
+    <p>Za navijače, prepoznatljiva himna pre početnog zvižduka, reflektori punih stadiona i neizvesnost dvomeča čine ovo takmičenje merilom uspeha za svaki klub u Evropi. U Ligu šampiona ne ulazi se samo zbog trofeja, već i zbog statusa među elitom kontinenta.</p>
+    <p>Svaka nova sezona donosi sudar različitih fudbalskih filozofija, od brzog presinga i vertikalne tranzicije do strpljive kontrole poseda i čvrstih defanzivnih blokova. Upravo ta raznovrsnost čini da utakmice često budu nepredvidive do poslednjeg sudijskog zvižduka.</p>
+
+    <div class="content-grid">
+      <div>
+        <h2>Format i put do pehara</h2>
+        <p>Moderna faza takmičenja donosi jedinstvenu ligašku tabelu u kojoj svaki klub igra više mečeva protiv različitih protivnika, čime se nagrađuje kontinuitet od prvog kola. Najuspešniji timovi obezbeđuju direktan plasman u osminu finala, dok ekipe iz sredine tabele prolaze kroz dodatni baraž.</p>
+        <p>U nokaut rundi nema mesta za opuštanje: greške u gostima ili pad koncentracije u završnici često odlučuju o prolazu dalje, sve do finala na unapred određenom evropskom stadionu.</p>
+
+        <h2>Zašto je posebna</h2>
+        <ul class="info-list">
+          <li><strong>Taktička raznovrsnost:</strong> Sudari različitih fudbalskih škola — od presinga u Premijer ligi do kontrole poseda u La Ligi i čvrstih blokova u Seriji A.</li>
+          <li><strong>Psihološki pritisak:</strong> Igrači i treneri se ocenjuju kroz nastupe u velikim utakmicama, gde jedan potez menja čitavu sezonu.</li>
+          <li><strong>Klupski koeficijent i prestiž:</strong> Svaka pobeda i remi donose bodove za nacionalni savez i dugoročnu poziciju kluba.</li>
+        </ul>
+
+        <h2>Najpoznatiji klupski simboli</h2>
+        <div class="club-grid">
+          <div class="club-chip">Real Madrid — rekorder po broju titula</div>
+          <div class="club-chip">AC Milan — evropska tradicija</div>
+          <div class="club-chip">Bayern München — nemačka dominacija</div>
+          <div class="club-chip">Liverpool FC — večeri na Enfildu</div>
+        </div>
+      </div>
+
+      <aside class="sticky-note">
+        <h3>Brzi pregled</h3>
+        <p><strong>Početak:</strong> 1955. (Kup šampiona)</p>
+        <p><strong>Organizator:</strong> UEFA</p>
+        <p><strong>Karakter:</strong> Najjače klupsko takmičenje u Evropi</p>
+        <p><strong>Završnica:</strong> Jedan finalni meč na neutralnom stadionu</p>
+      </aside>
+    </div>
+
+    <div class="cards-grid">
+      <article class="card">
+        <span class="card-badge">FAZA 1</span>
+        <h3>Ligaški deo</h3>
+        <p>Više kola sa različitim rivalima, uz dinamične promene na tabeli do poslednjeg minuta.</p>
+      </article>
+      <article class="card">
+        <span class="card-badge">FAZA 2</span>
+        <h3>Nokaut dvomeči</h3>
+        <p>Osmina finala, četvrtfinale i polufinale gde se svaka greška skupo plaća.</p>
+      </article>
+      <article class="card">
+        <span class="card-badge">FINALE</span>
+        <h3>Krunisanje prvaka</h3>
+        <p>Globalni spektakl koji zatvara klupsku sezonu i donosi „ušati” trofej.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 UEFA Portal — Edukativni web projekat</p>
+    <p>Sva prava zadržana.</p>
+  </footer>
+  <button type="button" id="backToTop" aria-label="Nazad na vrh">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
