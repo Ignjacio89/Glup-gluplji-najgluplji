@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UEFA Portal | Glavna takmičenja</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo-link">
+      <span class="logo-badge">UEFA</span>
+      <span>UEFA Portal</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Početna</a></li>
+      <li class="nav-item"><a href="o-uefi.html" class="nav-link">O UEFA-i</a></li>
+      <li class="nav-item has-dropdown">
+        <a href="liga-sampiona.html" class="nav-link">Lige ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="liga-sampiona.html">Liga šampiona</a></li>
+          <li><a href="liga-evrope.html">Liga Evrope</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="takmicenja.html" class="nav-link">Glavna takmičenja ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="premier-league.html">Premier League</a></li>
+          <li><a href="la-liga.html">La Liga</a></li>
+          <li><a href="serie-a.html">Serie A</a></li>
+          <li><a href="bundesliga.html">Bundesliga</a></li>
+          <li><a href="super-liga.html">Super liga</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="world-cup-turnir.html" class="nav-link">World Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="world-cup-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="world-cup-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="euro-turnir.html" class="nav-link">Euro Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="euro-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="euro-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="womens.html" class="nav-link">Women's</a></li>
+      <li class="nav-item"><a href="galerija.html" class="nav-link">Galerija</a></li>
+      <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li class="nav-item"><a href="registracija.html" class="nav-link">Registracija</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button type="button" id="themeToggle" class="theme-btn">Tamna</button>
+      <button type="button" id="hamburgerBtn" class="hamburger" aria-label="Meni">☰</button>
+    </div>
+  </nav>
+  <main class="page-wrapper">
+    <h1>Glavna takmičenja</h1>
+    <p>Zvanična UEFA takmičenja obuhvataju klupska i reprezentativna nadmetanja u <strong>fudbalu i futsalu</strong> širom Evrope. Kako bi sport bio dostupan i konkurentan svim uzrastima i nivoima, sistem je podeljen na <strong>seniorske, ženske, omladinske i amaterske kategorije</strong>.</p>
+    <p>U <strong>seniorskoj muškoj kategoriji</strong> najpoznatiji klupski turniri su UEFA Liga šampiona, Liga Evrope, Liga konferencija i UEFA Superkup, dok reprezentacije igraju Evropsko prvenstvo (Euro), Ligu nacija i kvalifikacije za Svetsko prvenstvo. U <strong>ženskoj kategoriji</strong> izdvajaju se UEFA Women's Champions League, Women's Euro i Women's Nations League.</p>
+    <p><strong>Omladinske kategorije</strong> uključuju UEFA Youth League za klubove i evropska prvenstva za selekcije U-21, U-19 i U-17. Za <strong>amatere</strong> se organizuje UEFA Regions' Cup (turnir regionalnih amaterskih selekcija), dok <strong>futsal</strong> ima svoju Ligu šampiona i Evropsko prvenstvo za seniore, žene i U-19 selekcije.</p>
+
+    <div class="form-grid" style="margin: 1.5rem 0;">
+      <div class="form-group">
+        <label for="searchInput">Pretraga takmičenja</label>
+        <input type="text" id="searchInput" placeholder="npr. Premier, Futsal, Euro, Women...">
+      </div>
+      <div class="form-group">
+        <label for="categoryFilter">Kategorija</label>
+        <select id="categoryFilter">
+          <option value="all">Sve kategorije</option>
+          <option value="lige">Nacionalne lige</option>
+          <option value="worldcup">World Cup</option>
+          <option value="euro">Euro Cup</option>
+          <option value="womens">Ženski fudbal</option>
+          <option value="ostalo">Omladinski, amaterski i futsal</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="cards-grid">
+      <article class="card filter-item" data-category="lige"><span class="card-badge">LIGA</span><h3>Premier League</h3><p>Engleska elita sa 20 klubova i najjačim tempom na svetu.</p><a href="premier-league.html" class="btn-primary">Detalji</a></article>
+      <article class="card filter-item" data-category="lige"><span class="card-badge">LIGA</span><h3>La Liga</h3><p>Špansko prvenstvo, dom tehničkog fudbala i evropskih rekordera.</p><a href="la-liga.html" class="btn-primary">Detalji</a></article>
+      <article class="card filter-item" data-category="lige"><span class="card-badge">LIGA</span><h3>Serie A</h3><p>Italijanska taktička škola i klubovi bogate tradicije.</p><a href="serie-a.html" class="btn-primary">Detalji</a></article>
+      <article class="card filter-item" data-category="lige"><span class="card-badge">LIGA</span><h3>Bundesliga</h3><p>Nemačkih 18 klubova sa najvećom prosečnom posećenošću.</p><a href="bundesliga.html" class="btn-primary">Detalji</a></article>
+      <article class="card filter-item" data-category="lige"><span class="card-badge">LIGA</span><h3>Super liga</h3><p>Najviši rang domaćeg klupskog fudbala i put ka Evropi.</p><a href="super-liga.html" class="btn-primary">Detalji</a></article>
+      <article class="card filter-item" data-category="worldcup"><span class="card-badge">WC</span><h3>World Cup Kvalifikacije</h3><p>Evropske grupe i baraž za plasman na Mundijal.</p><a href="world-cup-kvalifikacije.html" class="btn-primary">Detalji</a></article>
+      <article class="card filter-item" data-category="worldcup"><span class="card-badge">WC</span><h3>World Cup Turnir</h3><p>Grupna faza i nokaut sistem svetskog prvenstva.</p><a href="world-cup-turnir.html" class="btn-primary">Detalji</a></article>
+      <article class="card filter-item" data-category="euro"><span class="card-badge">EURO</span><h3>Euro Kvalifikacije</h3><p>Borba evropskih selekcija za završnicu kontinentalnog prvenstva.</p><a href="euro-kvalifikacije.html" class="btn-primary">Detalji</a></article>
+      <article class="card filter-item" data-category="euro"><span class="card-badge">EURO</span><h3>Euro Turnir</h3><p>Najbolje 24 reprezentacije Evrope svake četiri godine.</p><a href="euro-turnir.html" class="btn-primary">Detalji</a></article>
+      <article class="card filter-item" data-category="womens"><span class="card-badge">WOMEN'S</span><h3>UEFA Women's</h3><p>Liga šampiona za žene, Women's Euro i razvoj ženskog fudbala.</p><a href="womens.html" class="btn-primary">Detalji</a></article>
+      <article class="card filter-item" data-category="ostalo"><span class="card-badge">OMLADINSKI</span><h3>UEFA Youth League &amp; U-21</h3><p>Razvojna takmičenja za buduće zvezde evropskih klubova i reprezentacija.</p></article>
+      <article class="card filter-item" data-category="ostalo"><span class="card-badge">AMATERI &amp; FUTSAL</span><h3>Regions' Cup &amp; Futsal Euro</h3><p>Amaterski regionalni kup Evrope i zvanična evropska futsal prvenstva.</p></article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 UEFA Portal — Edukativni web projekat</p>
+    <p>Sva prava zadržana.</p>
+  </footer>
+  <button type="button" id="backToTop" aria-label="Nazad na vrh">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
