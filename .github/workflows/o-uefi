@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UEFA Portal | O UEFA-i</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo-link">
+      <span class="logo-badge">UEFA</span>
+      <span>UEFA Portal</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Početna</a></li>
+      <li class="nav-item"><a href="o-uefi.html" class="nav-link">O UEFA-i</a></li>
+      <li class="nav-item has-dropdown">
+        <a href="liga-sampiona.html" class="nav-link">Lige ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="liga-sampiona.html">Liga šampiona</a></li>
+          <li><a href="liga-evrope.html">Liga Evrope</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="takmicenja.html" class="nav-link">Glavna takmičenja ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="premier-league.html">Premier League</a></li>
+          <li><a href="la-liga.html">La Liga</a></li>
+          <li><a href="serie-a.html">Serie A</a></li>
+          <li><a href="bundesliga.html">Bundesliga</a></li>
+          <li><a href="super-liga.html">Super liga</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="world-cup-turnir.html" class="nav-link">World Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="world-cup-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="world-cup-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="euro-turnir.html" class="nav-link">Euro Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="euro-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="euro-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="womens.html" class="nav-link">Women's</a></li>
+      <li class="nav-item"><a href="galerija.html" class="nav-link">Galerija</a></li>
+      <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li class="nav-item"><a href="registracija.html" class="nav-link">Registracija</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button type="button" id="themeToggle" class="theme-btn">Tamna</button>
+      <button type="button" id="hamburgerBtn" class="hamburger" aria-label="Meni">☰</button>
+    </div>
+  </nav>
+  <main class="page-wrapper">
+    <div class="content-grid">
+      <div>
+        <h1>O UEFA-i</h1>
+        <p><strong>UEFA</strong> (Union of European Football Associations — Unija evropskih fudbalskih asocijacija) je krovno upravljačko telo fudbala, futsala i fudbala na pesku u Evropi. Osnovana je 15. juna 1954. godine u Bazelu, a danas joj je sedište u Nionu u Švajcarskoj. Njena osnovna uloga je organizacija najvećih evropskih klupskih i reprezentativnih takmičenja, donošenje pravila licenciranja klubova, finansijske kontrole i koordinacija između nacionalnih fudbalskih saveza.</p>
+        <p>Kroz svoju istoriju UEFA je prerasla iz male organizacije od dvadesetak osnivača u savez koji okuplja 55 nacionalnih asocijacija (uključujući i transkontinentalne zemlje poput Turske, Kazahstana, Gruzije i Azerbejdžana). Već u prvim godinama postojanja pokrenut je Kup evropskih šampiona (1955), preteča današnje Lige šampiona, a zatim i Evropsko prvenstvo reprezentacija (1960).</p>
+        <p>Danas UEFA ne upravlja samo elitnim profesionalnim sportom, već preko programa kao što je <em>HatTrick</em> vraća najveći deo prihoda nazad u nacionalne saveze. Ti fondovi se koriste za izgradnju stadiona i terena, edukaciju trenera i sudija, razvoj ženskog i omladinskog fudbala, kao i borbu protiv diskriminacije i nameštanja utakmica.</p>
+
+        <h2>Ključne istorijske prekretnice</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Godina</th><th>Događaj</th><th>Značaj</th></tr></thead>
+            <tbody>
+              <tr><td>1954</td><td>Osnivanje UEFA-e u Bazelu</td><td>Ujedinjenje evropskih nacionalnih saveza pod jednom kapom.</td></tr>
+              <tr><td>1955</td><td>Prvi Kup evropskih šampiona</td><td>Početak panevropskih klupskih takmičenja.</td></tr>
+              <tr><td>1960</td><td>Prvo Evropsko prvenstvo (Euro)</td><td>Zvanično takmičenje za evropske reprezentacije.</td></tr>
+              <tr><td>1984</td><td>Prvo Evropsko prvenstvo za žene</td><td>Institucionalizacija ženskog reprezentativnog fudbala.</td></tr>
+              <tr><td>1992</td><td>Rebranding u Ligu šampiona</td><td>Uvođenje grupne faze i moderne komercijalne strukture.</td></tr>
+              <tr><td>2021</td><td>Pokretanje Lige konferencija</td><td>Veća šansa za klubove iz manjih liga da igraju Evropu.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <aside class="sticky-note">
+        <h3>Lična karta UEFA-e</h3>
+        <ul class="info-list">
+          <li><strong>Osnovano:</strong> 15. jun 1954.</li>
+          <li><strong>Sedište:</strong> Nion, Švajcarska</li>
+          <li><strong>Članice:</strong> 55 nacionalnih saveza</li>
+          <li><strong>Sportovi:</strong> Fudbal, futsal, fudbal na pesku</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 UEFA Portal — Edukativni web projekat</p>
+    <p>Sva prava zadržana.</p>
+  </footer>
+  <button type="button" id="backToTop" aria-label="Nazad na vrh">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
