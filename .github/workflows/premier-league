@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UEFA Portal | Premier League</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo-link">
+      <span class="logo-badge">UEFA</span>
+      <span>UEFA Portal</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Početna</a></li>
+      <li class="nav-item"><a href="o-uefi.html" class="nav-link">O UEFA-i</a></li>
+      <li class="nav-item has-dropdown">
+        <a href="takmicenja.html" class="nav-link">Glavna takmičenja ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="premier-league.html">Premier League</a></li>
+          <li><a href="la-liga.html">La Liga</a></li>
+          <li><a href="serie-a.html">Serie A</a></li>
+          <li><a href="bundesliga.html">Bundesliga</a></li>
+          <li><a href="super-liga.html">Super liga</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="world-cup-turnir.html" class="nav-link">World Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="world-cup-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="world-cup-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="euro-turnir.html" class="nav-link">Euro Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="euro-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="euro-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="womens.html" class="nav-link">Women's</a></li>
+      <li class="nav-item"><a href="galerija.html" class="nav-link">Galerija</a></li>
+      <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li class="nav-item"><a href="registracija.html" class="nav-link">Registracija</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button type="button" id="themeToggle" class="theme-btn">Tamna</button>
+      <button type="button" id="hamburgerBtn" class="hamburger" aria-label="Meni">☰</button>
+    </div>
+  </nav>
+  <main class="page-wrapper">
+    <div class="content-grid">
+      <div>
+        <h1>Premier League</h1>
+        <p><strong>Premier League</strong> je najviši rang engleskog profesionalnog fudbala, osnovan 1992. godine kada su se najbolji klubovi odvojili od stare Fudbalske lige radi boljih TV prava i komercijalnog razvoja. Danas je to finansijski najmoćnija i globalno najgledanija fudbalska liga na svetu.</p>
+        <p><strong>Kako funkcioniše:</strong> Liga broji tačno 20 klubova koji tokom sezone (od avgusta do maja) igraju po dvokružnom sistemu — svako sa svakim kod kuće i u gostima, što čini ukupno 38 kola. Pobeda donosi 3 boda, remi 1, a poraz 0. Na kraju sezone prve četiri ekipe idu direktno u Ligu šampiona (uz moguće 5. mesto preko UEFA koeficijenta), petoplasirani ide u Ligu Evrope, a poslednja tri kluba direktno ispadaju u Championship.</p>
+        <p>Premier League je prepoznatljiva po visokom intenzitetu igre, fizičkoj snazi, velikom broju preokreta i čuvenom prazničnom rasporedu krajem decembra (<em>Boxing Day</em>).</p>
+
+        <h2>Najpoznatiji timovi u ligi</h2>
+        <div class="club-grid">
+          <div class="club-chip">Arsenal (London)</div>
+          <div class="club-chip">Manchester City (Mančester)</div>
+          <div class="club-chip">Liverpool (Liverpul)</div>
+          <div class="club-chip">Manchester United (Mančester)</div>
+          <div class="club-chip">Chelsea (London)</div>
+          <div class="club-chip">Tottenham Hotspur (London)</div>
+          <div class="club-chip">Newcastle United (Njukasl)</div>
+          <div class="club-chip">Aston Villa (Birmingem)</div>
+        </div>
+      </div>
+      <aside class="sticky-note">
+        <h3>Premier League ukratko</h3>
+        <ul class="info-list">
+          <li><strong>Država:</strong> Engleska</li>
+          <li><strong>Osnovano:</strong> 1992.</li>
+          <li><strong>Broj klubova:</strong> 20 (38 kola)</li>
+          <li><strong>Ispadanje:</strong> Poslednja 3 idu u Championship</li>
+          <li><strong>UEFA mesta:</strong> Top 4 (Liga šampiona)</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 UEFA Portal — Edukativni web projekat</p>
+    <p>Sva prava zadržana.</p>
+  </footer>
+  <button type="button" id="backToTop" aria-label="Nazad na vrh">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
