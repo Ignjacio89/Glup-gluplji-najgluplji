@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UEFA Portal | Liga Evrope</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo-link">
+      <span class="logo-badge">UEFA</span>
+      <span>UEFA Portal</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Početna</a></li>
+      <li class="nav-item"><a href="o-uefi.html" class="nav-link">O UEFA-i</a></li>
+      <li class="nav-item has-dropdown">
+        <a href="liga-sampiona.html" class="nav-link active">Lige ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="liga-sampiona.html">Liga šampiona</a></li>
+          <li><a href="liga-evrope.html" class="active">Liga Evrope</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="takmicenja.html" class="nav-link">Glavna takmičenja ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="premier-league.html">Premier League</a></li>
+          <li><a href="la-liga.html">La Liga</a></li>
+          <li><a href="serie-a.html">Serie A</a></li>
+          <li><a href="bundesliga.html">Bundesliga</a></li>
+          <li><a href="super-liga.html">Super liga</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="world-cup-turnir.html" class="nav-link">World Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="world-cup-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="world-cup-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item has-dropdown">
+        <a href="euro-turnir.html" class="nav-link">Euro Cup ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="euro-kvalifikacije.html">Kvalifikacije</a></li>
+          <li><a href="euro-turnir.html">Glavni turnir</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="womens.html" class="nav-link">Women's</a></li>
+      <li class="nav-item"><a href="galerija.html" class="nav-link">Galerija</a></li>
+      <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+      <li class="nav-item"><a href="registracija.html" class="nav-link">Registracija</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button type="button" id="themeToggle" class="theme-btn">Tamna</button>
+      <button type="button" id="hamburgerBtn" class="hamburger" aria-label="Meni">☰</button>
+    </div>
+  </nav>
+
+  <main class="page-wrapper">
+    <h1>Liga Evrope</h1>
+    <p>Liga Evrope je takmičenje izuzetne širine, tradicije i neizvesnosti, nastalo iz nekadašnjeg Kupa UEFA. Za mnoge klubove širom Evrope ovo je pozornica na kojoj se gradi evropsko iskustvo, afirmišu mladi igrači i osvajaju prvi veliki kontinentalni trofeji.</p>
+    <p>Za razliku od uskog kruga favorita u Ligi šampiona, u Ligi Evrope često odlučuju nijanse, dubina klupe i sposobnost da se izdrži naporan ritam domaćih prvenstava i evropskih gostovanja četvrtkom.</p>
+    <p>Kroz decenije ovo takmičenje je bilo odskočna daska za timove koji su kasnije postali redovni učesnici završnice Lige šampiona, ali i mesto gde su tradicionalni klubovi iz manjih fudbalskih sredina pisali svoje najslavnije stranice.</p>
+
+    <div class="content-grid">
+      <div>
+        <h2>Karakter i značaj takmičenja</h2>
+        <p>Put kroz Ligu Evrope retko je lak: timovi iz liga petice redovno se susreću sa šampionima manjih saveza i klubovima koji imaju dugogodišnji staž u nokaut završnicama. Zbog toga su iznenađenja česta, a atmosfera na tribinama jednako vatrena.</p>
+        <p>Osvajanje ovog takmičenja ima snažan sportski i klupski efekat, jer donosi prestižan pehar i potvrdu kvaliteta na međunarodnoj sceni.</p>
+
+        <h2>Šta izdvaja Ligu Evrope</h2>
+        <ul class="info-list">
+          <li><strong>Geografska širina:</strong> Više različitih stilova fudbala i putovanja širom kontinenta tokom cele sezone.</li>
+          <li><strong>Šansa za iskorak:</strong> Klubovi koji nemaju najveće budžete mogu da stignu daleko uz dobru organizaciju i timski duh.</li>
+          <li><strong>Drama u završnici:</strong> Produžeci, penali i preokreti u revanšima su zaštitni znak ovog takmičenja.</li>
+        </ul>
+
+        <h2>Uporedni pregled sa Ligom šampiona</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kriterijum</th>
+                <th>Liga šampiona</th>
+                <th>Liga Evrope</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Nivo konkurencije</td>
+                <td>Apsolutna evropska elita</td>
+                <td>Vrlo jak i ujednačen klupski nivo</td>
+              </tr>
+              <tr>
+                <td>Ritam i identitet</td>
+                <td>Globalni spektakl i rekordi</td>
+                <td>Tradicionalne večeri i česta iznenađenja</td>
+              </tr>
+              <tr>
+                <td>Značaj za klub</td>
+                <td>Vrhunac klupske hijerarhije</td>
+                <td>Veliki trofej i evropska afirmacija</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <aside class="sticky-note">
+        <h3>Brzi pregled</h3>
+        <p><strong>Koreni:</strong> Kup UEFA / Kup sajamskih gradova</p>
+        <p><strong>Organizator:</strong> UEFA</p>
+        <p><strong>Termini:</strong> Tradicionalno evropski četvrtci</p>
+        <p><strong>Završnica:</strong> Finale na neutralnom stadionu</p>
+      </aside>
+    </div>
+
+    <div class="cards-grid">
+      <article class="card">
+        <span class="card-badge">TRADICIJA</span>
+        <h3>Koreni Kupa UEFA</h3>
+        <p>Decenije dvomeča koji su oblikovali identitet mnogih evropskih klubova.</p>
+      </article>
+      <article class="card">
+        <span class="card-badge">NEIZVESNOST</span>
+        <h3>Bez apsolutnih zicera</h3>
+        <p>Razlike između nosilaca i izazivača često se tope već u prvim kolima.</p>
+      </article>
+      <article class="card">
+        <span class="card-badge">FINALE</span>
+        <h3>Jedan meč za istoriju</h3>
+        <p>Završni okršaj koji nagrađuje disciplinu, hrabrost i efikasnost.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 UEFA Portal — Edukativni web projekat</p>
+    <p>Sva prava zadržana.</p>
+  </footer>
+  <button type="button" id="backToTop" aria-label="Nazad na vrh">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
